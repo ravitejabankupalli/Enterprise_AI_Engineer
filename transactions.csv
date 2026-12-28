@@ -1,4 +1,6 @@
-date,description,amount,type
-2026-09-03,Salary,85000,credit
-2026-09-05,Rent,-22000,debit
-2026-10-11,Swiggy,-640,debit
+date,description,amount
+2026-12-01,Salary,85000
+2026-12-02,Rent,-25000
+2026-12-03,Groceries,-3200
+2026-12-05,EMI,-18000
+2026-12-07,Electricity,-1500
