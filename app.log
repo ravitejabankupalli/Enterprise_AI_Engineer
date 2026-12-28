@@ -1,0 +1,11 @@
+2026-12-28 19:59:29,264 INFO Started processing
+2026-12-28 19:59:29,265 INFO Large debit: Rent of amount -25000.0
+2026-12-28 19:59:29,265 INFO Large debit: EMI of amount -18000.0
+2026-12-28 19:59:50,441 INFO Started processing
+2026-12-28 19:59:50,441 ERROR File not found: [Errno 2] No such file or directory: 'transaction.csv'
+2026-12-28 20:00:05,765 INFO Started processing
+2026-12-28 20:00:05,766 INFO Large debit: Rent of amount -25000.0
+2026-12-28 20:00:05,766 INFO Large debit: EMI of amount -18000.0
+2026-12-28 20:02:17,412 INFO Started processing
+2026-12-28 20:02:17,412 WARNING Large debit: Rent of amount -25000.0
+2026-12-28 20:02:17,413 WARNING Large debit: EMI of amount -18000.0
