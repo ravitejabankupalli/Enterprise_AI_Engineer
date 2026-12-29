@@ -4,3 +4,5 @@ mypy==2.4.1
 mypy_extensions==1.2.0
 pathspec==1.1.1
 typing_extensions==4.16.0
+
+pytest

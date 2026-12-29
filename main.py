@@ -1,7 +1,7 @@
 import account
 from storage import save_accounts, load_accounts
 
-accs = [account.accounts("ravi", 5000), account.accounts("vaishu", 8000)]
+accs = [account.Account("ravi", 5000), account.Account("vaishu", 8000)]
 accs[0].deposit(2500)
 save_accounts(accs, "accounts.json")
 
